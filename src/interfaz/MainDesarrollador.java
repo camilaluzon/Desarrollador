@@ -5,9 +5,9 @@ import modelo.Proyecto;
 
 public class MainDesarrollador {
     public static void main(String[] args) {
-        Desarrollador d1 = new Desarrollador("D01", "Ana", "Backend", 20);
-        Desarrollador d2 = new Desarrollador("D02", "Luis", "Frontend", 15);
-        Desarrollador d3 = new Desarrollador("D03", "Carlos", "QA", 25);
+        Desarrollador d1 = new Desarrollador("C01", "Lucia", "Backend", 20);
+        Desarrollador d2 = new Desarrollador("C02", "Luis", "Frontend", 15);
+        Desarrollador d3 = new Desarrollador("C03", "Charles", "QA", 25);
 
         Proyecto proyecto = new Proyecto("Sistema de ventas");
         System.out.println(proyecto.mostrarEquipo());
